@@ -205,6 +205,9 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Downloaded model checkpoints and datasets
+data/
+
 # Ruff stuff:
 .ruff_cache/
 
